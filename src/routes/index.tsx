@@ -2,7 +2,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowDown, ArrowUpRight, Asterisk, Leaf, MoveUpRight, Plus } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-import nutritionImage from "@/assets/nutrition.asset.json";
+import nutritionImage from "@/assets/still-life.png";
 
 export const Route = createFileRoute("/")({
   head: () => ({ meta: [
@@ -44,7 +44,7 @@ function Index() {
           </div>
           <div className="hero-art">
             <div className="image-frame">
-              <img src={nutritionImage.url} alt="Čerstvá brokolice, avokádo a limetky v moderním zeleném zátiší" width={1024} height={1024} fetchPriority="high" />
+              <img src={nutritionImage} alt="Čerstvá brokolice, avokádo a limetky v moderním zeleném zátiší" width={1024} height={1024} fetchPriority="high" />
               <div className="image-label"><Leaf size={15} /> PŘIROZENĚ. PO VAŠEM.</div>
             </div>
             <div className="round-stamp"><Asterisk size={48} strokeWidth={1.3} /><span>MALÉ KROKY.<br />VELKÁ ZMĚNA.</span></div>
